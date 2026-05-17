@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Minimal style">
+  <rect width="800" height="600" fill="#111827"/>
+  <rect x="120" y="100" width="560" height="320" rx="24" fill="#1f2937"/>
+  <rect x="160" y="150" width="200" height="200" rx="20" fill="#374151"/>
+  <rect x="400" y="180" width="240" height="24" rx="12" fill="#9ca3af"/>
+  <rect x="400" y="230" width="220" height="20" rx="10" fill="#6b7280"/>
+  <text x="400" y="520" font-family="Arial, sans-serif" font-size="26" fill="#9ca3af" text-anchor="middle">Minimal look</text>
+</svg>
+

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Fashion article">
+  <rect width="800" height="600" fill="#f8fafc"/>
+  <rect x="80" y="80" width="640" height="360" rx="24" fill="#e2e8f0"/>
+  <rect x="120" y="120" width="240" height="200" rx="16" fill="#cbd5f5"/>
+  <rect x="400" y="140" width="280" height="24" rx="12" fill="#94a3b8"/>
+  <rect x="400" y="190" width="240" height="20" rx="10" fill="#cbd5f5"/>
+  <rect x="400" y="230" width="220" height="20" rx="10" fill="#cbd5f5"/>
+  <text x="400" y="520" font-family="Arial, sans-serif" font-size="26" fill="#64748b" text-anchor="middle">Fashion notes</text>
+</svg>
+

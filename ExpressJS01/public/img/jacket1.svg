@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="Jacket">
+  <rect width="800" height="800" fill="#0f172a"/>
+  <rect x="240" y="140" width="320" height="520" rx="40" fill="#334155" stroke="#94a3b8" stroke-width="6"/>
+  <rect x="300" y="200" width="200" height="360" rx="24" fill="#1f2937"/>
+  <text x="400" y="740" font-family="Arial, sans-serif" font-size="28" fill="#94a3b8" text-anchor="middle">Bomber</text>
+</svg>
+
